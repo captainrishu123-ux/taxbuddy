@@ -6,7 +6,8 @@
   "scripts": {
     "start": "node server.js",
     "dev": "node --watch server.js",
-    "build": "echo 'No build step required'"
+    
+  "build": "echo 'No build step required'"
   },
   "repository": {
     "type": "git",
