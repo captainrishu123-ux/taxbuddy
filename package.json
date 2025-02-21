@@ -1,11 +1,12 @@
 {
   "name": "taxbuddy",
   "version": "1.0.0",
-  "description": "A optimal solution for tax optimisation",
+  "description": "An optimal solution for tax optimisation",
   "main": "server.js",
   "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1",
-    "dev": "node --watch server"
+    "start": "node server.js",
+    "dev": "node --watch server.js",
+    "build": "echo 'No build step required'"
   },
   "repository": {
     "type": "git",
