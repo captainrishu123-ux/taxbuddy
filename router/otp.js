@@ -14,7 +14,7 @@ const transporter = nodemailer.createTransport({
   port: 465,
   auth: {
     user: process.env.EMAIL_USER,       // Your email address from .env
-    pass: process.env.EMAIL_PASS,       // Your email password or app password from .env
+    pass: "lzkhaayggybqdhad",       // Your email password or app password from .env
   },
 });
 
